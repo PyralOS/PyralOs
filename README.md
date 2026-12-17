@@ -26,7 +26,9 @@ You must know (or be willing to learn):
 - Hardware bring-up
 - Documentation
 
-P.S.: The project is currently named PyralOS, though the name may change later on.
+> [!NOTE]
+> The project is currently named PyralOS, though the name may change later on.
+> It's also in a very early state, so anything that breaks should be reported [through issues](https://github.com/PyralOS/PyralOS/issues)
 
 # Learn More
 
